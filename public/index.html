@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshad Gupta — UI/UX Designer, Web &amp; Application Developer</title>
+  <meta name="description"
+    content="Portfolio of Harshad Gupta, a UI/UX Designer, Web Developer, and Application Developer in Mumbai, India. Experienced in Figma design systems, React.js, Node.js, MySQL, and Android development.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Harshad Gupta — UI/UX Designer, Web &amp; Application Developer">
+  <meta property="og:description"
+    content="Designing 110+ production screens in Figma and engineering web &amp; Android applications across React.js, Node.js, Java, and SQL.">
+  <meta property="og:image" content="assets/images/harshadg.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Harshad Gupta — UI/UX Designer, Web &amp; Application Developer">
+  <meta property="twitter:description"
+    content="Designing 110+ production screens in Figma and engineering web &amp; Android applications.">
+  <meta property="twitter:image" content="assets/images/harshadg.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css?v=3.1.0">
+  <link rel="stylesheet" href="css/responsive.css?v=3.1.0">
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-backdrop" aria-hidden="true"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Harshad Gupta Home">
+        <span class="logo-mark">HG</span>
+        <span class="logo-text">Harshad Gupta</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="#projects" class="nav-link">Work</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Capabilities</a>
+        <a href="#credentials" class="nav-link">Credentials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="cmd-trigger" class="cmd-trigger" aria-label="Open quick navigation menu"
+          title="Quick Navigation (Ctrl+K)">
+          <span class="cmd-label">Quick Jump</span>
+          <kbd class="mono">⌘K</kbd>
+        </button>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme"
+          title="Toggle Dark / Light Theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="assets/resume/Harshad%20Gupta.pdf" target="_blank" rel="noopener noreferrer"
+          class="btn btn-nav-resume">
+          <span>Resume</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13">
+            <path d="M7 17L17 7"></path>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+      <a href="#projects" class="mobile-link"><span class="mono-idx">01</span> Selected Work</a>
+      <a href="#experience" class="mobile-link"><span class="mono-idx">02</span> Experience</a>
+      <a href="#skills" class="mobile-link"><span class="mono-idx">03</span> Capabilities &amp; Process</a>
+      <a href="#credentials" class="mobile-link"><span class="mono-idx">04</span> Education &amp; Certifications</a>
+      <a href="#contact" class="mobile-link"><span class="mono-idx">05</span> Contact</a>
+      <a href="assets/resume/Harshad%20Gupta.pdf" target="_blank" rel="noopener noreferrer"
+        class="btn btn-primary btn-mobile-resume">View Resume (PDF)</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left: Authority & Positioning -->
+          <div class="hero-main">
+            <div class="hero-eyebrow-row">
+              <span class="status-pill">
+                <span class="status-dot"></span>
+                <span>Open to Product Design &amp; Developer Roles</span>
+              </span>
+              <span class="location-tag mono">Dombivli, Mumbai · India</span>
+            </div>
+
+            <h1 class="hero-title">
+              Crafting intuitive interfaces<br>
+              <span class="serif-emphasis">&amp; reliable software.</span>
+            </h1>
+
+            <p class="hero-summary">
+              I'm <strong>Harshad Gupta</strong> — a UI/UX Designer, Web Developer, and Application Developer. I bridge
+              Figma wireframing, interactive prototyping, and developer handoff with production engineering in React.js,
+              Node.js, MySQL, and Android.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#projects" class="btn btn-primary">
+                <span>View Selected Work</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="assets/resume/Harshad%20Gupta.pdf" download="Harshad_Gupta_Resume.pdf" class="btn btn-outline">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="15" height="15">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <button type="button" class="btn btn-ghost copy-trigger" data-copy="harshadgupta66@gmail.com">
+                <span>Copy Email</span>
+              </button>
+            </div>
+
+            <!-- Clean Typographic Impact Strip -->
+            <div class="hero-metrics">
+              <div class="metric-cell">
+                <strong>70+</strong>
+                <span>EasyTracker Screens (Web &amp; Mobile)</span>
+              </div>
+              <div class="metric-cell">
+                <strong>40+</strong>
+                <span>LeadFlow Dashboard Screens</span>
+              </div>
+              <div class="metric-cell">
+                <strong>4 Products</strong>
+                <span>Figma Systems, React &amp; Android</span>
+              </div>
+              <div class="metric-cell">
+                <strong>NASSCOM</strong>
+                <span>Web &amp; Software Dev Certified</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Executive Portrait Card -->
+          <aside class="hero-profile-card" aria-label="Harshad Gupta profile card">
+            <div class="profile-media">
+              <img src="assets/images/harshadg.png" alt="Studio portrait of Harshad Gupta" class="profile-photo">
+              <div class="profile-vignette" aria-hidden="true"></div>
+            </div>
+
+            <div class="profile-meta">
+              <div class="profile-identity">
+                <div>
+                  <h2>Harshad Gupta</h2>
+                  <p>UI/UX Designer · Full-Stack &amp; Android Dev</p>
+                </div>
+                <span class="profile-badge mono">MCA '27</span>
+              </div>
+
+              <div class="profile-links">
+                <a href="https://www.linkedin.com/in/im-harshadgupta/" target="_blank" rel="noopener noreferrer">
+                  <span>LinkedIn</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13">
+                    <path d="M7 17L17 7"></path>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+                <a href="https://github.com/im-harshad" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13">
+                    <path d="M7 17L17 7"></path>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+                <a href="mailto:harshadgupta66@gmail.com">
+                  <span>Email</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13">
+                    <path d="M7 17L17 7"></path>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / SELECTED WORK -->
+    <section id="projects" class="section-band">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="section-kicker mono">01 / SELECTED WORK</span>
+            <h2 class="section-title">Featured Case Studies &amp; Builds</h2>
+          </div>
+
+          <div class="project-filters" role="group" aria-label="Filter projects by discipline">
+            <button type="button" class="filter-btn active" data-filter="all">All <span class="mono">04</span></button>
+            <button type="button" class="filter-btn" data-filter="ui-ux">UI/UX Design <span class="mono">02</span></button>
+            <button type="button" class="filter-btn" data-filter="web-dev">Web Dev <span class="mono">01</span></button>
+            <button type="button" class="filter-btn" data-filter="app-dev">Android App <span class="mono">01</span></button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: EasyTracker -->
+          <article class="project-card" data-category="ui-ux">
+            <div class="project-stage stage-slate">
+              <div class="stage-chrome">
+                <span class="stage-dots"><i></i><i></i><i></i></span>
+                <span class="mono">EasyTracker · Figma System</span>
+                <span class="stage-pill emerald">70+ Screens</span>
+              </div>
+              <div class="stage-canvas et-canvas">
+                <div class="et-desktop">
+                  <div class="et-nav-rail">
+                    <span class="active">Dashboard</span>
+                    <span>Machines</span>
+                    <span>Tickets</span>
+                    <span>Reports</span>
+                  </div>
+                  <div class="et-content">
+                    <div class="et-stat-row">
+                      <div><b>98.4%</b><small>Plant Uptime</small></div>
+                      <div><b>14</b><small>Active Tasks</small></div>
+                      <div><b>&lt; 3 Clicks</b><small>Log Flow</small></div>
+                    </div>
+                    <div class="et-ticket">
+                      <i class="sev high"></i>
+                      <span>CNC-04 Spindle Overheat</span>
+                      <em class="mono">CRITICAL</em>
+                    </div>
+                    <div class="et-ticket">
+                      <i class="sev ok"></i>
+                      <span>Press #2 Preventive Check</span>
+                      <em class="mono">VERIFIED</em>
+                    </div>
+                  </div>
+                </div>
+                <div class="et-mobile" aria-hidden="true">
+                  <div class="et-mob-bar">Floor App</div>
+                  <div class="et-mob-card">
+                    <b>Report Issue</b>
+                    <small>Scan Asset QR</small>
+                  </div>
+                  <div class="et-mob-btn">+ Log Breakdown</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="discipline">UI/UX Design · Cross-Platform</span>
+                <span class="timeline mono">Feb 2026 – Jul 2026</span>
+              </div>
+              <h3>EasyTracker</h3>
+              <p>
+                Designed the complete responsive UI/UX for a centralized industrial maintenance and task management
+                application spanning 70+ desktop and mobile screens, interactive prototypes, and developer handoff.
+              </p>
+
+              <div class="project-details-bar">
+                <div><span>Role</span><strong>UI/UX Designer</strong></div>
+                <div><span>Deliverables</span><strong>70+ Screens · Figma Handoff</strong></div>
+              </div>
+
+              <div class="chip-row">
+                <span class="chip">Figma</span>
+                <span class="chip">Wireframing</span>
+                <span class="chip">Interactive Prototypes</span>
+                <span class="chip">Design Handoff</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal" data-modal="modal-easytracker">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+                <a href="https://www.figma.com/design/NsdqwS6Mg5hIpva7LyW4n2/Easy-Tracker?node-id=0-1&t=B2KKBN7qGfzIlzHn-1"
+                  target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  <span>Open Figma</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13">
+                    <path d="M7 17L17 7"></path>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: LeadFlow -->
+          <article class="project-card" data-category="ui-ux">
+            <div class="project-stage stage-blue">
+              <div class="stage-chrome">
+                <span class="stage-dots"><i></i><i></i><i></i></span>
+                <span class="mono">LeadFlow · Web Workspace</span>
+                <span class="stage-pill blue">40+ Screens</span>
+              </div>
+              <div class="stage-canvas lf-canvas">
+                <div class="lf-board">
+                  <div class="lf-lane">
+                    <div class="lf-lane-head"><span>Qualified</span><em class="mono">08</em></div>
+                    <div class="lf-deal"><b>Apex Logistics</b><small>Enterprise · ₹4.2L</small></div>
+                    <div class="lf-deal"><b>Nova Retail</b><small>Growth · ₹1.8L</small></div>
+                  </div>
+                  <div class="lf-lane">
+                    <div class="lf-lane-head"><span>Proposal</span><em class="mono">05</em></div>
+                    <div class="lf-deal focused"><b>Stravira Cloud</b><small>Annual · ₹6.5L</small></div>
+                    <div class="lf-deal"><b>Kinetix Labs</b><small>Pilot · ₹2.1L</small></div>
+                  </div>
+                  <div class="lf-lane">
+                    <div class="lf-lane-head"><span>Closed Won</span><em class="mono">12</em></div>
+                    <div class="lf-deal won"><b>Meridian Tech</b><small>Signed · ₹5.0L</small></div>
+                    <div class="lf-deal"><b>Orbital Mfg</b><small>Signed · ₹3.4L</small></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="discipline">UI/UX Design · SaaS Dashboard</span>
+                <span class="timeline mono">Feb 2026 – Jul 2026</span>
+              </div>
+              <h3>LeadFlow</h3>
+              <p>
+                Designed 40+ screens in Figma for a web CRM application featuring structured Kanban pipelines, clear
+                information hierarchy, and consistent multi-view navigation.
+              </p>
+
+              <div class="project-details-bar">
+                <div><span>Role</span><strong>UI/UX Designer</strong></div>
+                <div><span>Deliverables</span><strong>40+ High-Fidelity Screens</strong></div>
+              </div>
+
+              <div class="chip-row">
+                <span class="chip">Figma</span>
+                <span class="chip">User Flows</span>
+                <span class="chip">Kanban UX</span>
+                <span class="chip">Responsive Web</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal" data-modal="modal-leadflow">
+                  <span>View Case Study</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: LocalLink -->
+          <article class="project-card" data-category="web-dev">
+            <div class="project-stage stage-emerald">
+              <div class="stage-chrome">
+                <span class="stage-dots"><i></i><i></i><i></i></span>
+                <span class="mono">LocalLink · Full-Stack Web</span>
+                <span class="stage-pill emerald">React + Node + SQL</span>
+              </div>
+              <div class="stage-canvas ll-canvas">
+                <div class="ll-ui">
+                  <div class="ll-bar">
+                    <span>Mumbai · Home &amp; Technical Services</span>
+                    <em class="mono">Search</em>
+                  </div>
+                  <div class="ll-row">
+                    <span class="ll-badge">AS</span>
+                    <div><b>Arjun Electricals</b><small>4.9 ★ · Verified Specialist · Available Today</small></div>
+                    <span class="ll-action">Book</span>
+                  </div>
+                  <div class="ll-row">
+                    <span class="ll-badge alt">MK</span>
+                    <div><b>Mehta HVAC Systems</b><small>4.8 ★ · 120+ Completed Bookings</small></div>
+                    <span class="ll-action">Book</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="discipline">Full-Stack Web Development</span>
+                <span class="timeline mono">Independent Project</span>
+              </div>
+              <h3>LocalLink</h3>
+              <p>
+                Independently developed a web-based platform connecting users with local service providers for service
+                discovery, communication, and appointment booking through a clean, accessible interface.
+              </p>
+
+              <div class="project-details-bar">
+                <div><span>Role</span><strong>Web Developer</strong></div>
+                <div><span>Stack</span><strong>React.js · Node.js · MySQL</strong></div>
+              </div>
+
+              <div class="chip-row">
+                <span class="chip">React.js</span>
+                <span class="chip">Node.js</span>
+                <span class="chip">Express.js</span>
+                <span class="chip">MySQL</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal" data-modal="modal-locallink">
+                  <span>Architecture Breakdown</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Watcho -->
+          <article class="project-card" data-category="app-dev">
+            <div class="project-stage stage-amber">
+              <div class="stage-chrome">
+                <span class="stage-dots"><i></i><i></i><i></i></span>
+                <span class="mono">Watcho · Android Commerce</span>
+                <span class="stage-pill amber">Java + XML + SQLite</span>
+              </div>
+              <div class="stage-canvas wo-canvas">
+                <div class="wo-device">
+                  <div class="wo-notch"></div>
+                  <div class="wo-screen">
+                    <div class="wo-top"><strong>WATCHO</strong><span class="mono">Cart (2)</span></div>
+                    <div class="wo-banner"><b>Chronograph X1</b><small>₹12,499 · Ready to Ship</small></div>
+                    <div class="wo-items">
+                      <div><b>Minimalist</b><small>₹6,999</small></div>
+                      <div><b>Diver Pro</b><small>₹15,200</small></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="wo-arch">
+                  <div><span class="mono">UI LAYER</span><strong>Native Android XML Views</strong></div>
+                  <div><span class="mono">LOGIC</span><strong>Java Activity &amp; Adapter Flow</strong></div>
+                  <div><span class="mono">STORAGE</span><strong>SQLite Local Cart Persistence</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="discipline">Android Application Development</span>
+                <span class="timeline mono">Android Studio</span>
+              </div>
+              <h3>Watcho E-Commerce Application</h3>
+              <p>
+                Developed the frontend of an academic Android e-commerce application, crafting user-facing screens,
+                structured XML interfaces, and local SQLite persistence for a consistent mobile shopping experience.
+              </p>
+
+              <div class="project-details-bar">
+                <div><span>Role</span><strong>Android Frontend Developer</strong></div>
+                <div><span>Stack</span><strong>Java · XML · SQLite</strong></div>
+              </div>
+
+              <div class="chip-row">
+                <span class="chip">Java</span>
+                <span class="chip">XML</span>
+                <span class="chip">Android Studio</span>
+                <span class="chip">SQLite</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal" data-modal="modal-watcho">
+                  <span>Engineering Breakdown</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / WORK EXPERIENCE (STICKY RAIL EDITORIAL LAYOUT) -->
+    <section id="experience" class="section-band section-surface">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-rail">
+            <span class="section-kicker mono">02 / WORK EXPERIENCE</span>
+            <h2 class="section-title">Industry Experience</h2>
+            <p class="rail-desc">
+              End-to-end UI/UX design ownership across web dashboards and cross-platform industrial software, from
+              early wireframes to engineering handoff.
+            </p>
+          </div>
+
+          <div class="editorial-body">
+            <article class="exp-panel">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-date mono">FEB 2026 – JUL 2026</span>
+                  <h3>UI/UX Designer</h3>
+                  <p class="exp-org">AanantaTech Stravira LLP · Mumbai</p>
+                </div>
+                <div class="exp-kpis">
+                  <div><strong>70+</strong><span>EasyTracker Screens</span></div>
+                  <div><strong>40+</strong><span>LeadFlow Screens</span></div>
+                </div>
+              </div>
+
+              <ul class="exp-bullets">
+                <li>
+                  <strong>LeadFlow Web Application:</strong> Designed 40+ screens in Figma, including structured
+                  wireframes and user-focused interfaces supporting clear workflows and consistent navigation.
+                </li>
+                <li>
+                  <strong>EasyTracker Maintenance Suite:</strong> Designed the complete UI/UX for a centralized
+                  industrial maintenance and task management application covering 70+ screens across desktop and mobile
+                  platforms.
+                </li>
+                <li>
+                  <strong>Wireframing &amp; Interactive Prototyping:</strong> Created wireframes and interactive Figma
+                  prototypes to communicate user journeys, application workflows, and interface interactions.
+                </li>
+                <li>
+                  <strong>Information Architecture &amp; Usability:</strong> Focused on intuitive navigation, clear
+                  information hierarchy, responsive layouts, and streamlined task management workflows.
+                </li>
+                <li>
+                  <strong>Developer Collaboration &amp; Handoff:</strong> Collaborated closely with the engineering team
+                  and delivered comprehensive design handoff packages to support accurate EasyTracker implementation.
+                </li>
+              </ul>
+
+              <div class="chip-row">
+                <span class="chip">Figma</span>
+                <span class="chip">Wireframing</span>
+                <span class="chip">Interactive Prototyping</span>
+                <span class="chip">Responsive Layouts</span>
+                <span class="chip">Developer Handoff</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / CAPABILITIES & PROCESS -->
+    <section id="skills" class="section-band">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-rail">
+            <span class="section-kicker mono">03 / CAPABILITIES</span>
+            <h2 class="section-title">Core Competencies &amp; Process</h2>
+            <p class="rail-desc">
+              Combining product design thinking with full-stack and mobile engineering eliminates handoff friction
+              between design intent and shipped software.
+            </p>
+          </div>
+
+          <div class="editorial-body">
+            <!-- 4-Step Delivery Workflow -->
+            <div class="process-strip">
+              <div class="process-cell">
+                <span class="mono">01</span>
+                <h4>User Flows &amp; Research</h4>
+                <p>Translate domain workflows and user journeys into low-friction navigation paths.</p>
+              </div>
+              <div class="process-cell">
+                <span class="mono">02</span>
+                <h4>Wireframes &amp; Hierarchy</h4>
+                <p>Validate layout density, scannability, and responsive breakpoints early.</p>
+              </div>
+              <div class="process-cell">
+                <span class="mono">03</span>
+                <h4>Figma Systems &amp; Handoff</h4>
+                <p>Deliver reusable component libraries, interactive prototypes, and dev specs.</p>
+              </div>
+              <div class="process-cell">
+                <span class="mono">04</span>
+                <h4>Web &amp; Mobile Code</h4>
+                <p>Build production interfaces and APIs across React, Node.js, MySQL, and Android.</p>
+              </div>
+            </div>
+
+            <!-- 3 Competency Cards -->
+            <div class="competency-grid">
+              <div class="comp-card">
+                <div class="comp-head">
+                  <span class="mono">DESIGN</span>
+                  <h3>UI/UX Design</h3>
+                </div>
+                <p>User-centered product interfaces for web applications and mobile platforms.</p>
+                <div class="chip-row">
+                  <span class="chip">Figma</span>
+                  <span class="chip">Wireframing</span>
+                  <span class="chip">Interactive Prototyping</span>
+                  <span class="chip">User Flows</span>
+                  <span class="chip">UX Research</span>
+                  <span class="chip">Responsive Design</span>
+                  <span class="chip">Mobile App Design</span>
+                  <span class="chip">Web Application Design</span>
+                </div>
+              </div>
+
+              <div class="comp-card">
+                <div class="comp-head">
+                  <span class="mono">WEB</span>
+                  <h3>Web Development</h3>
+                </div>
+                <p>Responsive frontend architectures paired with Express REST APIs and MySQL.</p>
+                <div class="chip-row">
+                  <span class="chip">HTML5</span>
+                  <span class="chip">CSS3</span>
+                  <span class="chip">JavaScript</span>
+                  <span class="chip">Bootstrap</span>
+                  <span class="chip">React.js</span>
+                  <span class="chip">Node.js</span>
+                  <span class="chip">Express.js</span>
+                  <span class="chip">MySQL</span>
+                </div>
+              </div>
+
+              <div class="comp-card">
+                <div class="comp-head">
+                  <span class="mono">MOBILE</span>
+                  <h3>Application Development</h3>
+                </div>
+                <p>Native Android interfaces and cross-platform mobile foundations with SQLite.</p>
+                <div class="chip-row">
+                  <span class="chip">Java</span>
+                  <span class="chip">XML</span>
+                  <span class="chip">Flutter</span>
+                  <span class="chip">React Native</span>
+                  <span class="chip">Android Studio</span>
+                  <span class="chip">SQLite</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / EDUCATION, CERTIFICATIONS & RESUME -->
+    <section id="credentials" class="section-band section-surface">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-rail">
+            <span class="section-kicker mono">04 / CREDENTIALS</span>
+            <h2 class="section-title">Education &amp; Certifications</h2>
+            <p class="rail-desc">
+              Formal academic training in software development paired with NASSCOM industry certifications.
+            </p>
+          </div>
+
+          <div class="editorial-body">
+            <div class="cred-grid">
+              <!-- Education -->
+              <div class="cred-panel">
+                <h3 class="cred-heading mono">ACADEMIC BACKGROUND</h3>
+                <div class="edu-stack">
+                  <div class="edu-row">
+                    <div class="edu-head">
+                      <strong>Master of Computer Applications (MCA)</strong>
+                      <span class="pill-status pursuing">Pursuing · 2025–2027</span>
+                    </div>
+                    <p>VIVA Institute of Technology · University of Mumbai</p>
+                  </div>
+                  <div class="edu-row">
+                    <div class="edu-head">
+                      <strong>B.Voc. in Software Development</strong>
+                      <span class="pill-status completed">Completed · 2022–2025</span>
+                    </div>
+                    <p>Jai Hind College · University of Mumbai</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Certifications -->
+              <div class="cred-panel">
+                <h3 class="cred-heading mono">CERTIFICATIONS</h3>
+                <ul class="cert-stack">
+                  <li>
+                    <span>NASSCOM Web Developer</span>
+                    <em class="mono">NASSCOM</em>
+                  </li>
+                  <li>
+                    <span>NASSCOM Junior Software Developer</span>
+                    <em class="mono">NASSCOM</em>
+                  </li>
+                  <li>
+                    <span>Dynamic User Interfaces (UI) for Websites</span>
+                    <em class="mono">UI Design</em>
+                  </li>
+                  <li>
+                    <span>Business Excel Certificate Course in Data Analytics</span>
+                    <em class="mono">Analytics</em>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Resume Callout -->
+            <div class="cv-bar">
+              <div>
+                <span class="mono">CURRICULUM VITAE</span>
+                <h3>Download or inspect my single-page resume</h3>
+                <p>Complete overview of professional experience, projects, technical stack, and academic record.</p>
+              </div>
+              <div class="cv-actions">
+                <a href="assets/resume/Harshad%20Gupta.pdf" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline">View PDF</a>
+                <a href="assets/resume/Harshad%20Gupta.pdf" download="Harshad_Gupta_Resume.pdf"
+                  class="btn btn-primary">Download CV</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / CONTACT -->
+    <section id="contact" class="section-band">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="editorial-rail">
+            <span class="section-kicker mono">05 / CONTACT</span>
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="rail-desc">
+              Available for UI/UX Designer, Web Developer, and Application Developer opportunities. I respond within 24
+              hours.
+            </p>
+
+            <div class="direct-list">
+              <div class="direct-item">
+                <div>
+                  <span class="mono">EMAIL</span>
+                  <a href="mailto:harshadgupta66@gmail.com">harshadgupta66@gmail.com</a>
+                </div>
+                <button type="button" class="copy-pill copy-trigger" data-copy="harshadgupta66@gmail.com">Copy</button>
+              </div>
+              <div class="direct-item">
+                <div>
+                  <span class="mono">PHONE</span>
+                  <a href="tel:+919699733920">+91 9699733920</a>
+                </div>
+                <span class="mono dim">IST</span>
+              </div>
+              <div class="direct-item">
+                <div>
+                  <span class="mono">LOCATION</span>
+                  <strong>Dombivli, Mumbai, Maharashtra</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="editorial-body">
+            <div class="contact-card">
+              <div class="contact-card-head">
+                <h3>Send a Direct Message</h3>
+                <p>Delivered securely via Express &amp; Nodemailer.</p>
+              </div>
+
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-honeypot" aria-hidden="true">
+                  <label for="honeypot">Leave blank</label>
+                  <input type="text" id="honeypot" name="honeypot" tabindex="-1" autocomplete="off">
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="fullName">Full Name <span class="req">*</span></label>
+                    <input type="text" id="fullName" name="name" placeholder="Jane Doe" autocomplete="name" required>
+                    <span class="field-error" id="name-error">Please enter at least 2 characters.</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email">Email Address <span class="req">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="jane@company.com" autocomplete="email"
+                      required>
+                    <span class="field-error" id="email-error">Please enter a valid email address.</span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="topic">Inquiry Topic</label>
+                  <select id="topic" name="topic">
+                    <option value="Full-Time / Contract Role">Full-Time / Contract Role</option>
+                    <option value="UI/UX Design">UI/UX Design</option>
+                    <option value="Full-Stack Web Development">Full-Stack Web Development</option>
+                    <option value="Mobile App Development">Mobile App Development</option>
+                    <option value="General Inquiry">General Inquiry</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Message <span class="req">*</span></label>
+                  <textarea id="message" name="message" rows="5"
+                    placeholder="Share details about the opportunity, project scope, or timeline..." required></textarea>
+                  <span class="field-error" id="message-error">Please enter at least 10 characters.</span>
+                </div>
+
+                <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+                <button type="submit" id="submit-btn" class="btn btn-primary btn-full">
+                  <span class="btn-label">Send Message</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Harshad Gupta</strong>
+        <span>UI/UX Designer · Web Developer · Application Developer</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/im-harshadgupta/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/im-harshad" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:harshadgupta66@gmail.com">Email</a>
+        <a href="assets/resume/Harshad%20Gupta.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+      </div>
+      <div class="footer-copy mono">&copy; <span id="current-year">2026</span> Harshad Gupta</div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODALS -->
+  <div class="modal-overlay" id="modal-easytracker" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modal-et-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono modal-kicker">CASE STUDY 01 · UI/UX DESIGN</span>
+          <h2 id="modal-et-title">EasyTracker — Industrial Maintenance Suite</h2>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-stats">
+          <div><span>Role</span><strong>UI/UX Designer</strong></div>
+          <div><span>Scope</span><strong>70+ Desktop &amp; Mobile Screens</strong></div>
+          <div><span>Company</span><strong>AanantaTech Stravira LLP</strong></div>
+          <div><span>Timeline</span><strong>Feb 2026 – Jul 2026</strong></div>
+        </div>
+        <div class="modal-sections">
+          <div class="modal-block">
+            <h3>Problem &amp; Context</h3>
+            <p>Industrial floor operators and plant supervisors lacked a unified digital system to log breakdowns,
+              assign maintenance tasks, and monitor asset uptime across desktop and mobile devices.</p>
+          </div>
+          <div class="modal-block">
+            <h3>Design Execution</h3>
+            <ul>
+              <li><strong>Multi-Platform Coverage:</strong> Designed 70+ responsive screens tailored for both plant-floor
+                mobile operators and desktop supervisors.</li>
+              <li><strong>Wireframing &amp; Prototyping:</strong> Built structured wireframes and interactive Figma
+                prototypes to validate user journeys and breakdown workflows.</li>
+              <li><strong>Developer Handoff:</strong> Collaborated directly with developers, providing organized
+                components and clear specifications for accurate implementation.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a href="https://www.figma.com/design/NsdqwS6Mg5hIpva7LyW4n2/Easy-Tracker?node-id=0-1&t=B2KKBN7qGfzIlzHn-1"
+            target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Inspect Figma File</a>
+          <button type="button" class="btn btn-outline btn-sm modal-close-action">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-leadflow" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modal-lf-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono modal-kicker">CASE STUDY 02 · WEB APPLICATION UI/UX</span>
+          <h2 id="modal-lf-title">LeadFlow — Web Application Dashboard</h2>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-stats">
+          <div><span>Role</span><strong>UI/UX Designer</strong></div>
+          <div><span>Scope</span><strong>40+ Web Screens</strong></div>
+          <div><span>Company</span><strong>AanantaTech Stravira LLP</strong></div>
+          <div><span>Timeline</span><strong>Feb 2026 – Jul 2026</strong></div>
+        </div>
+        <div class="modal-sections">
+          <div class="modal-block">
+            <h3>Problem &amp; Context</h3>
+            <p>Teams managing incoming leads needed a clear, low-friction web interface supporting structured pipeline
+              stages without visual clutter or confusing navigation.</p>
+          </div>
+          <div class="modal-block">
+            <h3>Design Execution</h3>
+            <ul>
+              <li><strong>Structured Wireframes:</strong> Mapped 40+ screens in Figma supporting clear end-to-end
+                workflow progression.</li>
+              <li><strong>Kanban &amp; Hierarchy:</strong> Prioritized intuitive navigation, clear visual hierarchy, and
+                consistent interface patterns across all modules.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline btn-sm modal-close-action">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-locallink" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modal-ll-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono modal-kicker">CASE STUDY 03 · WEB DEVELOPMENT</span>
+          <h2 id="modal-ll-title">LocalLink — Service Provider Platform</h2>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-stats">
+          <div><span>Role</span><strong>Web Developer</strong></div>
+          <div><span>Frontend</span><strong>React.js</strong></div>
+          <div><span>Backend</span><strong>Node.js &amp; Express</strong></div>
+          <div><span>Database</span><strong>MySQL</strong></div>
+        </div>
+        <div class="modal-sections">
+          <div class="modal-block">
+            <h3>Engineering Scope</h3>
+            <p>Independently developed a web-based platform connecting users with local service providers for service
+              discovery, communication, and booking through a simple, user-friendly interface.</p>
+          </div>
+          <div class="modal-block">
+            <h3>Technical Implementation</h3>
+            <ul>
+              <li><strong>React UI:</strong> Built modular discovery, provider listing, and booking flows.</li>
+              <li><strong>Node.js &amp; MySQL:</strong> Implemented structured REST endpoints and relational persistence
+                for user accounts, providers, and scheduled bookings.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline btn-sm modal-close-action">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-watcho" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modal-wo-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono modal-kicker">CASE STUDY 04 · ANDROID APPLICATION</span>
+          <h2 id="modal-wo-title">Watcho — Android E-Commerce Application</h2>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-stats">
+          <div><span>Role</span><strong>Android Frontend Developer</strong></div>
+          <div><span>Language</span><strong>Java &amp; XML</strong></div>
+          <div><span>IDE</span><strong>Android Studio</strong></div>
+          <div><span>Database</span><strong>SQLite</strong></div>
+        </div>
+        <div class="modal-sections">
+          <div class="modal-block">
+            <h3>Application Overview</h3>
+            <p>Developed the frontend of an academic Android e-commerce application, creating user-facing screens and
+              structured interfaces for a consistent online shopping experience.</p>
+          </div>
+          <div class="modal-block">
+            <h3>Technical Highlights</h3>
+            <ul>
+              <li><strong>XML Screen Architecture:</strong> Designed responsive mobile layouts for catalog browsing,
+                item inspection, and cart workflows.</li>
+              <li><strong>SQLite Persistence:</strong> Integrated local SQLite storage in Java for responsive offline
+                cart and catalog state.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline btn-sm modal-close-action">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMAND PALETTE (CTRL/CMD + K) -->
+  <div class="cmd-overlay" id="cmd-palette" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Quick navigation menu">
+    <div class="cmd-box">
+      <div class="cmd-head">
+        <input type="text" id="cmd-input" placeholder="Jump to section or action..." autocomplete="off"
+          aria-label="Filter commands">
+        <kbd class="mono">ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmd-list">
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#projects">
+          <span>Selected Work &amp; Case Studies</span><em class="mono">01</em>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#experience">
+          <span>Work Experience — AanantaTech</span><em class="mono">02</em>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#skills">
+          <span>Capabilities &amp; Technical Stack</span><em class="mono">03</em>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#credentials">
+          <span>Education &amp; NASSCOM Certifications</span><em class="mono">04</em>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#contact">
+          <span>Contact &amp; Inquiry Form</span><em class="mono">05</em>
+        </button>
+        <button type="button" class="cmd-item" data-action="copy" data-value="harshadgupta66@gmail.com">
+          <span>Copy Email Address (harshadgupta66@gmail.com)</span><em class="mono">Action</em>
+        </button>
+        <button type="button" class="cmd-item" data-action="theme">
+          <span>Toggle Dark / Light Theme</span><em class="mono">Theme</em>
+        </button>
+        <a href="assets/resume/Harshad%20Gupta.pdf" target="_blank" rel="noopener noreferrer" class="cmd-item">
+          <span>Open Resume (PDF)</span><em class="mono">PDF</em>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button type="button" id="back-to-top-btn" class="back-to-top-btn" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/main.js?v=3.1.0"></script>
+</body>
+
+</html>
