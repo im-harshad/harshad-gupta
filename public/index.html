@@ -174,8 +174,8 @@
                 <span>LeadFlow Dashboard Screens</span>
               </div>
               <div class="metric-cell">
-                <strong>4 Products</strong>
-                <span>Figma Systems, React &amp; Android</span>
+                <strong>5 Products</strong>
+                <span>Figma, Next.js, Three.js &amp; Android</span>
               </div>
               <div class="metric-cell">
                 <strong>NASSCOM</strong>
@@ -239,9 +239,9 @@
           </div>
 
           <div class="project-filters" role="group" aria-label="Filter projects by discipline">
-            <button type="button" class="filter-btn active" data-filter="all">All <span class="mono">04</span></button>
+            <button type="button" class="filter-btn active" data-filter="all">All <span class="mono">05</span></button>
             <button type="button" class="filter-btn" data-filter="ui-ux">UI/UX Design <span class="mono">02</span></button>
-            <button type="button" class="filter-btn" data-filter="web-dev">Web Dev <span class="mono">01</span></button>
+            <button type="button" class="filter-btn" data-filter="web-dev">Web Dev <span class="mono">02</span></button>
             <button type="button" class="filter-btn" data-filter="app-dev">Android App <span class="mono">01</span></button>
           </div>
         </div>
@@ -462,7 +462,77 @@
             </div>
           </article>
 
-          <!-- Project 4: Watcho -->
+          <!-- Project 4: SwaadSetu -->
+          <article class="project-card" data-category="web-dev" data-spec="Card · SwaadSetu · 2-col">
+            <div class="project-stage stage-indigo tilt-stage">
+              <div class="stage-chrome">
+                <span class="stage-dots"><i></i><i></i><i></i></span>
+                <span class="mono">SwaadSetu · 3D Dining OS</span>
+                <span class="stage-pill blue">Next.js + Three.js</span>
+              </div>
+              <div class="stage-canvas sw-canvas">
+                <div class="sw-pavilion">
+                  <div class="sw-3d-badge mono">3D PAVILION · WALKABLE</div>
+                  <div class="sw-dish-card">
+                    <b>Paneer Tikka Platter</b>
+                    <small>Virtual Waiter · Spice: Medium</small>
+                  </div>
+                  <div class="sw-orbit mono">Three.js WebGL Scene</div>
+                </div>
+                <div class="sw-kitchen">
+                  <div class="sw-k-row">
+                    <span class="mono">TABLE 04</span>
+                    <em class="sw-status prep">Preparing</em>
+                  </div>
+                  <div class="sw-k-row">
+                    <span class="mono">KITCHEN KDS</span>
+                    <em class="sw-status live">Live Sync</em>
+                  </div>
+                  <div class="sw-k-bar">
+                    <span>Order #108 → Kitchen Screen</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="discipline">Full-Stack &amp; 3D Web</span>
+                <span class="timeline mono">Deployed Platform</span>
+              </div>
+              <h3>SwaadSetu</h3>
+              <p>
+                Independently built and deployed an interactive 3D digital dining platform replacing static QR menus
+                with a walkable 3D food pavilion, smart virtual waiter for dish discovery, and real-time table-to-kitchen
+                order tracking.
+              </p>
+
+              <div class="project-details-bar">
+                <div><span>Role</span><strong>Full-Stack Developer</strong></div>
+                <div><span>Stack</span><strong>Next.js · TypeScript · Three.js</strong></div>
+              </div>
+
+              <div class="chip-row">
+                <span class="chip">Next.js</span>
+                <span class="chip">TypeScript</span>
+                <span class="chip">Three.js</span>
+                <span class="chip">Express.js</span>
+                <span class="chip">MySQL</span>
+              </div>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal" data-modal="modal-swaadsetu">
+                  <span>Architecture Breakdown</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Watcho -->
           <article class="project-card" data-category="app-dev">
             <div class="project-stage stage-amber">
               <div class="stage-chrome">
@@ -660,11 +730,14 @@
                   <span class="chip">HTML5</span>
                   <span class="chip">CSS3</span>
                   <span class="chip">JavaScript</span>
-                  <span class="chip">Bootstrap</span>
+                  <span class="chip">TypeScript</span>
                   <span class="chip">React.js</span>
+                  <span class="chip">Next.js</span>
+                  <span class="chip">Three.js</span>
                   <span class="chip">Node.js</span>
                   <span class="chip">Express.js</span>
                   <span class="chip">MySQL</span>
+                  <span class="chip">Supabase</span>
                 </div>
               </div>
 
@@ -1040,6 +1113,58 @@
             </ul>
           </div>
         </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline btn-sm modal-close-action">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 5: SwaadSetu -->
+  <div class="modal-overlay" id="modal-swaadsetu" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modal-sw-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono modal-kicker">CASE STUDY 05 · 3D FULL-STACK WEB</span>
+          <h2 id="modal-sw-title">SwaadSetu — Interactive 3D Digital Dining</h2>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-stats">
+          <div><span>Role</span><strong>Full-Stack Developer</strong></div>
+          <div><span>Frontend</span><strong>Next.js · TypeScript</strong></div>
+          <div><span>3D Engine</span><strong>Three.js</strong></div>
+          <div><span>Backend</span><strong>Express.js · MySQL</strong></div>
+        </div>
+
+        <div class="modal-tabs" role="tablist">
+          <button type="button" class="m-tab active" data-mtab="sw-1">01 · Concept</button>
+          <button type="button" class="m-tab" data-mtab="sw-2">02 · 3D &amp; Virtual Waiter</button>
+          <button type="button" class="m-tab" data-mtab="sw-3">03 · Kitchen Sync</button>
+        </div>
+
+        <div class="m-panel active" id="sw-1">
+          <h3>Reimagining Table Ordering</h3>
+          <p>Independently built and deployed an interactive 3D digital dining platform that replaces static QR PDF
+            menus with an immersive, spatial browsing experience.</p>
+        </div>
+        <div class="m-panel" id="sw-2">
+          <h3>Walkable 3D Pavilion &amp; Virtual Waiter</h3>
+          <ul>
+            <li><strong>Three.js Spatial Menu:</strong> Built a walkable 3D food pavilion in Next.js and TypeScript
+              where diners explore dishes interactively.</li>
+            <li><strong>Smart Virtual Waiter:</strong> Guided dish discovery helping guests filter and choose menu
+              items seamlessly.</li>
+          </ul>
+        </div>
+        <div class="m-panel" id="sw-3">
+          <h3>Real-Time Table-to-Kitchen Pipeline</h3>
+          <p>Connected customer table orders through Express.js APIs and MySQL persistence directly to live kitchen
+            display screens for real-time order status tracking.</p>
+        </div>
+
         <div class="modal-footer">
           <button type="button" class="btn btn-outline btn-sm modal-close-action">Close</button>
         </div>

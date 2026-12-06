@@ -972,6 +972,7 @@ textarea {
 .stage-emerald { background-image: radial-gradient(circle at 80% 10%, var(--emerald-soft), transparent 65%); }
 .stage-amber { background-image: radial-gradient(circle at 80% 10%, var(--amber-soft), transparent 65%); }
 .stage-slate { background-image: radial-gradient(circle at 20% 10%, var(--accent-soft), transparent 65%); }
+.stage-indigo { background-image: radial-gradient(circle at 50% 0%, var(--accent-soft), transparent 70%); }
 
 .stage-chrome {
   display: flex;
@@ -1314,6 +1315,21 @@ textarea {
 
 .wo-arch span { display: block; font-size: 0.6rem; color: var(--text-muted); }
 .wo-arch strong { font-size: 0.72rem; }
+
+/* SwaadSetu 3D & Kitchen Preview */
+.sw-canvas { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 10px; align-items: stretch; }
+.sw-pavilion { border: 1px solid var(--border); border-radius: 8px; padding: 10px; background-color: var(--bg-surface); display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.sw-3d-badge { font-size: 0.58rem; color: var(--accent); font-weight: 600; letter-spacing: 0.04em; }
+.sw-dish-card { background-color: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: 8px; }
+.sw-dish-card b { display: block; font-size: 0.7rem; }
+.sw-dish-card small { font-size: 0.6rem; color: var(--text-muted); }
+.sw-orbit { font-size: 0.6rem; color: var(--text-muted); border-top: 1px dashed var(--border-strong); padding-top: 6px; }
+.sw-kitchen { display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }
+.sw-k-row { display: flex; align-items: center; justify-content: space-between; padding: 7px 9px; border: 1px solid var(--border); border-radius: 6px; background-color: var(--bg-surface); font-size: 0.62rem; }
+.sw-status { font-style: normal; font-size: 0.58rem; font-weight: 600; padding: 2px 6px; border-radius: 4px; }
+.sw-status.prep { background: var(--amber-soft); color: var(--amber); }
+.sw-status.live { background: var(--emerald-soft); color: var(--emerald); }
+.sw-k-bar { padding: 6px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); font-size: 0.62rem; font-weight: 600; text-align: center; }
 
 /* Card Copy */
 .project-content {

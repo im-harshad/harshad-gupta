@@ -56,6 +56,7 @@ describe('Portfolio Express Server & Contact API', () => {
     assert.match(html, /EasyTracker/);
     assert.match(html, /LeadFlow/);
     assert.match(html, /LocalLink/);
+    assert.match(html, /SwaadSetu/);
     assert.match(html, /Watcho/);
   });
 
