@@ -1,140 +1,68 @@
-# Harshad Gupta - Professional Portfolio Website
+<div align="center">
 
-A premium, fully responsive, and highly secure personal portfolio website designed for Harshad Gupta, representing his multidisciplinary expertise as a UI/UX Designer, Web Developer, and Application Developer.
+# Harshad Gupta
 
-## Features
+**UI/UX Designer · Full-Stack Web & Application Developer**
 
-- **Multidisciplinary Showcase**: Seamlessly integrates UI/UX layouts, web applications, and mobile interfaces.
-- **Premium Aesthetics**: High-contrast modern interface with custom grid overlay graphics and an interactive canvas particle background.
-- **Light & Dark Mode**: Persistent theme selection stored in the visitor's browser (`localStorage`).
-- **Responsive Architecture**: Fluid layout systems tested down to 375px mobile viewports.
-- **Interactive Modals**: In-depth, clean case study displays for EasyTracker and LeadFlow.
-- **Project Filtering**: Fast, client-side category filtering (All, UI/UX, Web, App).
-- **Secure Contact Form**:
-  - Connected to a Node.js + Express backend endpoint.
-  - Implements **Rate Limiting** (max 5 requests per 15 minutes per IP).
-  - Uses **Helmet** for secure HTTP headers.
-  - Input validation, trimming, sanitization, and length limits.
-  - Hidden **Honeypot** input for bot protection.
-  - Integrates **Nodemailer** to dispatch submissions securely with visitor `Reply-To` headers.
+*Bridging Figma design systems with production React, Node.js, and Android software.*
+
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-harshad--gupta--portfolio.netlify.app-2563eb?style=for-the-badge)](https://harshad-gupta-portfolio.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-im--harshadgupta-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/im-harshadgupta/)
+[![Email](https://img.shields.io/badge/Email-harshadgupta66%40gmail.com-10b981?style=for-the-badge)](mailto:harshadgupta66@gmail.com)
+
+</div>
 
 ---
 
-## Technology Stack
+## Live Showcase
 
-- **Frontend**: HTML5, CSS3, Vanilla JavaScript (ES6)
-- **Backend**: Node.js, Express.js
-- **Email Dispatch**: Nodemailer
-- **Security**: Helmet, Express-Rate-Limit, CORS
+> **Explore the deployed site:** **https://harshad-gupta-portfolio.netlify.app**
 
 ---
 
-## Folder Structure
+## Who I Am
 
-```text
-portfolio/
-│
-├── public/
-│   ├── index.html
-│   ├── css/
-│   │   ├── style.css
-│   │   └── responsive.css
-│   ├── js/
-│   │   └── main.js
-│   ├── assets/
-│   │   └── resume/
-│   │       └── Harshad Gupta.pdf  <-- Your real resume PDF
-│   ├── robots.txt
-│   └── sitemap.xml
-│
-├── routes/
-│   └── contact.js
-│
-├── server.js
-├── package.json
-├── .env
-├── .env.example
-└── README.md
-```
+I work at the intersection of **product design** and **software engineering** — taking ambiguous product workflows from early user flows and interactive Figma prototypes all the way to clean, responsive, production-ready code.
+
+- **Design-to-Code Discipline:** Experienced in owning complete UI/UX systems in Figma (wireframes, component libraries, interactive prototypes, and developer handoff) while understanding the engineering constraints of React.js, Node.js, relational SQL, and native Android.
+- **Proven Product Scale:** Designed **110+ production screens** across web dashboards and cross-platform industrial applications during my tenure at **AanantaTech Stravira LLP**.
+- **Based in:** Dombivli, Mumbai, Maharashtra, India · Pursuing **MCA (2025–2027)** after completing **B.Voc. in Software Development (2022–2025)**.
 
 ---
 
-## Installation & Setup
+## Highlighted Work
 
-### Prerequisites
-
-Make sure you have [Node.js](https://nodejs.org/) installed (v16+ recommended).
-
-### 1. Install Dependencies
-
-In the root directory of the project, run:
-
-```bash
-npm install
-```
-
-### 2. Configure Environment Variables
-
-Create a copy of `.env.example` and name it `.env`:
-
-```bash
-cp .env.example .env
-```
-
-Open `.env` and fill out your SMTP mail settings:
-
-```env
-PORT=3000
-SMTP_HOST=smtp.gmail.com
-SMTP_PORT=587
-SMTP_SECURE=false
-SMTP_USER=your-email@gmail.com
-SMTP_PASS=your-app-password
-CONTACT_RECEIVER_EMAIL=harshadgupta66@gmail.com
-```
-
-> [!IMPORTANT]
-> Never commit your `.env` file containing secrets to public Git repositories. The `.gitignore` file should exclude `.env`.
-
-### 3. Run Locally
-
-Start the server using:
-
-```bash
-npm start
-```
-
-The website will be available at [http://localhost:3000](http://localhost:3000).
+| Project | Role | Scope & Impact | Stack / Tools |
+| :--- | :--- | :--- | :--- |
+| **EasyTracker** | UI/UX Designer | Complete industrial maintenance & task management suite across **70+ desktop & mobile screens** with <3-click breakdown reporting and full Figma handoff. | Figma, Design Systems, Prototyping |
+| **LeadFlow** | UI/UX Designer | B2B SaaS CRM & sales pipeline workspace spanning **40+ high-fidelity screens** with structured Kanban progression and clear KPI hierarchy. | Figma, User Flows, SaaS Dashboard UX |
+| **LocalLink** | Web Developer | Independently built full-stack marketplace connecting customers with verified local service providers for discovery and appointment booking. | React.js, Node.js, Express.js, MySQL |
+| **Watcho** | Android Frontend Dev | Native Android e-commerce application featuring structured XML product views and local SQLite cart persistence. | Java, XML, Android Studio, SQLite |
 
 ---
 
-## Gmail SMTP App Password Guide
+## What Makes This Portfolio Unique
 
-If you are using Gmail to send emails (`smtp.gmail.com`), Google requires you to configure an **App Password** rather than your regular account password:
+Built from scratch as an interactive showcase of both design craft and frontend engineering:
 
-1. Go to your [Google Account settings](https://myaccount.google.com/).
-2. Navigate to **Security**.
-3. Under *How you sign in to Google*, ensure **2-Step Verification** is enabled.
-4. Click on **2-Step Verification**, scroll to the bottom, and select **App passwords**.
-5. Select **Mail** and **Other (Custom name)** (e.g., "Portfolio Website").
-6. Click **Generate** and copy the 16-character code.
-7. Paste this code into the `SMTP_PASS` field inside your `.env` file.
+- **Figma Spec X-Ray Overlay (`Specs` / `Shift + S`):** Toggle live component boundaries, grid rules, and typography/spacing tokens directly over the page — just like inspecting a live Figma artboard.
+- **Interactive Design-to-Code Lab:** Adjust live accent tokens, border-radius, and density presets to watch a real maintenance UI component and its corresponding React/CSS token spec update in real time.
+- **Quick-Jump Command Palette (`Ctrl + K` / `⌘K`):** Keyboard-driven navigation across case studies, credentials, theme switching (`Dark` / `Light`), and quick actions.
+- **Dual-Hosted Contact Architecture:** Backed by Express + Nodemailer locally and a Netlify Serverless Function (`/api/contact`) in production with HTML-escaping, honeypot filtering, and strict input validation.
 
 ---
 
-## Maintenance & Updates
+## Core Capabilities & Credentials
 
-### How to Replace the Resume PDF
-1. Save your new resume PDF file as `Harshad Gupta.pdf`.
-2. Move it to the `public/assets/resume/` directory, overwriting the file.
-3. If you want to rename the file (e.g. `Harshad_Gupta_Resume.pdf`), place it in `public/assets/resume/` and update references in `public/index.html` (search for `Harshad%20Gupta.pdf`).
+- **UI/UX Design:** Figma, Wireframing, Interactive Prototyping, User Flows, UX Research, Responsive Web & Mobile Design, Developer Handoff
+- **Web Engineering:** React.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, Node.js, Express.js, MySQL
+- **Application Engineering:** Java, XML, Android Studio, Flutter, React Native, SQLite
+- **Certifications:** NASSCOM Web Developer · NASSCOM Junior Software Developer · Dynamic User Interfaces (UI) for Websites · Business Excel Certificate in Data Analytics
 
-### How to Add New Projects
-1. Open `public/index.html` and locate the `<div class="projects-grid">` container.
-2. Duplicate one of the existing project card structures:
-   ```html
-   <div class="project-card" data-category="web-dev">
-     <!-- Card content -->
-   </div>
-   ```
-3. Update the `data-category` attribute (`ui-ux`, `web-dev`, or `app-dev`), name, role, details, and actions.
+---
+
+<div align="center">
+
+**[Visit Live Portfolio](https://harshad-gupta-portfolio.netlify.app)** · **[View Resume (PDF)](https://harshad-gupta-portfolio.netlify.app/assets/resume/Harshad%20Gupta.pdf)** · **[Connect on LinkedIn](https://www.linkedin.com/in/im-harshadgupta/)**
+
+</div>
