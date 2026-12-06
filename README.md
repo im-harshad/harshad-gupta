@@ -6,7 +6,7 @@
 
 *Bridging Figma design systems with production React, Node.js, and Android software.*
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-harshad--gupta--portfolio.netlify.app-2563eb?style=for-the-badge)](https://harshad-gupta-portfolio.netlify.app)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-harshad--gupta.netlify.app-2563eb?style=for-the-badge)](https://harshad-gupta.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-im--harshadgupta-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/im-harshadgupta/)
 [![Email](https://img.shields.io/badge/Email-harshadgupta66%40gmail.com-10b981?style=for-the-badge)](mailto:harshadgupta66@gmail.com)
 
@@ -35,7 +35,6 @@ I work at the intersection of **product design** and **software engineering** 鈥
 | Project | Role | Scope & Impact | Stack / Tools |
 | :--- | :--- | :--- | :--- |
 | **EasyTracker** | UI/UX Designer | Complete industrial maintenance & task management suite across **70+ desktop & mobile screens** with <3-click breakdown reporting and full Figma handoff. | Figma, Design Systems, Prototyping |
-| **LeadFlow** | UI/UX Designer | B2B SaaS CRM & sales pipeline workspace spanning **40+ high-fidelity screens** with structured Kanban progression and clear KPI hierarchy. | Figma, User Flows, SaaS Dashboard UX |
 | **LocalLink** | Web Developer | Independently built full-stack marketplace connecting customers with verified local service providers for discovery and appointment booking. | React.js, Node.js, Express.js, MySQL |
 | **Watcho** | Android Frontend Dev | Native Android e-commerce application featuring structured XML product views and local SQLite cart persistence. | Java, XML, Android Studio, SQLite |
 
@@ -63,6 +62,6 @@ Built from scratch as an interactive showcase of both design craft and frontend 
 
 <div align="center">
 
-**[Visit Live Portfolio](https://harshad-gupta-portfolio.netlify.app)** 路 **[View Resume (PDF)](https://harshad-gupta-portfolio.netlify.app/assets/resume/Harshad%20Gupta.pdf)** 路 **[Connect on LinkedIn](https://www.linkedin.com/in/im-harshadgupta/)**
+**[Visit Live Portfolio](https://harshad-gupta.netlify.app)** 路 **[View Resume (PDF)](https://harshad-gupta.netlify.app/assets/resume/Harshad%20Gupta.pdf)** 路 **[Connect on LinkedIn](https://www.linkedin.com/in/im-harshadgupta/)**
 
 </div>
