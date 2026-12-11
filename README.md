@@ -35,7 +35,7 @@ I work at the intersection of **product design** and **software engineering** �
 | Project | Role | Scope & Impact | Stack / Tools |
 | :--- | :--- | :--- | :--- |
 | **EasyTracker** | UI/UX Designer | Complete industrial maintenance & task management suite across **70+ desktop & mobile screens** with <3-click breakdown reporting and full Figma handoff. | Figma, Design Systems, Prototyping |
-| **LocalLink** | Web Developer | Independently built full-stack marketplace connecting customers with verified local service providers for discovery and appointment booking. | React.js, Node.js, Express.js, MySQL |
+| **LocalLink** | Full-Stack Web Developer | Responsive local services marketplace with provider verification, role-based dashboards (customer/provider/admin), RESTful APIs, and subscription/revenue analytics. | React.js, Node.js, Express.js, MySQL, Docker |
 | **SwaadSetu** | Full-Stack Developer | Interactive 3D digital dining platform replacing static QR menus with a walkable 3D food pavilion, smart virtual waiter, and real-time table-to-kitchen order tracking. | Next.js, TypeScript, Three.js, Express.js, MySQL |
 | **Watcho** | Android Frontend Dev | Native Android e-commerce application featuring structured XML product views and local SQLite cart persistence. | Java, XML, Android Studio, SQLite |
 
@@ -55,7 +55,7 @@ Built from scratch as an interactive showcase of both design craft and frontend 
 ## Core Capabilities & Credentials
 
 - **UI/UX Design:** Figma, Wireframing, Interactive Prototyping, User Flows, UX Research, Responsive Web & Mobile Design, Developer Handoff
-- **Web Engineering:** React.js, Next.js, TypeScript, Three.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, Node.js, Express.js, MySQL, Supabase
+- **Web Engineering:** React.js, Next.js, TypeScript, Three.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, Node.js, Express.js, MySQL, Supabase, Docker
 - **Application Engineering:** Java, XML, Android Studio, Flutter, React Native, SQLite
 - **Certifications:** NASSCOM Web Developer · NASSCOM Junior Software Developer · Dynamic User Interfaces (UI) for Websites · Business Excel Certificate in Data Analytics
 
